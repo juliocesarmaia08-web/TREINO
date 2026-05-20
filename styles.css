@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top, #2a0f3f, #0b0b0f 60%)
+}
+
+img {
+    width: 450px;
+    height: 374;
+    margin-top: 80px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p {
+    width: 1000px;
+    margin-left: 650px;
+    margin-bottom: 35px;
+    font-weight: 400;
+    font-size: 32px;
+    margin-top: 12px;
+    color: rgb(145, 141, 141)
+}
+
+main {
+    margin-left: 535px;
+    width: 850px;
+    height: 380px;
+    border-radius: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+#numero {
+    margin-top: 25px;
+    letter-spacing: 5px;
+    margin-left: 320px;
+    margin-bottom: 45px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #d4d4d4;
+}
+
+
+input {
+    /* width: 800px grid; */
+    display: inline-flex;
+    flex-direction: row;
+    margin: 0 54px 0 61px;
+    height: 60px;
+    /* padding-right: 100px; */
+    border-radius: 12px;
+    padding: 0 16px;
+    font-size: 25px;
+    font-weight: 500px;
+    margin-bottom: 45px;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #71717a;
+    outline: none;
+    cursor: pointer;
+}
+
+button {
+    width: 780px;
+    margin-left: 35px;
+    margin-bottom: 50px;
+    height: 70px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 18px;
+    background: linear-gradient(90deg, #ff5f6d, #a855f7);
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+    outline: none;
+    cursor: pointer;
+    border: none;
+}
+
+
+
+
+#boa-sorte {
+    margin-left: 380px;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 20px;
+    color: #a1a1aa;
+    margin-top: 12px;
+}
+
+.trevo {
+    width: 20px;
+    display: inline-block;
+    margin-left: 520px;
+    margin-bottom: 200px;
+}
+
+
+
+
+button:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+button:active{
+    opacity: 0.8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* input {
+    width: 342px;
+    height: 74px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.25);
+    font-weight: 500;
+    font-size: 40px;
+    color: rgba(255, 255, 255, 1);
+    padding-left: 16px;
+    outline: none;
+    border: none;
+    cursor: pointer; */
+
+/* } */
+
+/* button {
+    width: 342px;
+    height: 72px;
+    font-weight: 700;
+    font-size: 36px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(174, 195, 70, 1)
+} */
